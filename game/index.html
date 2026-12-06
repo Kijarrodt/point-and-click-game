@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Light of Gull Rock — a point and click game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+
+  <div id="titlebar">
+    <span id="game-title">The Last Light of Gull Rock</span>
+    <span id="objective">Relight the lighthouse before dawn.</span>
+  </div>
+
+  <div id="toast" class="hidden"></div>
+
+  <div id="inventory" aria-label="Inventory">
+    <div class="inv-label">PACK</div>
+    <div class="slot" id="slot-0"><span class="slot-empty">—</span></div>
+    <div class="slot" id="slot-1"><span class="slot-empty">—</span></div>
+  </div>
+
+  <div id="dialogue" class="hidden">
+    <div id="speaker"></div>
+    <div id="dialogue-text"></div>
+    <div id="dialogue-hint">click to continue ▸</div>
+  </div>
+
+  <div id="title-screen">
+    <h1>The Last Light<br>of Gull Rock</h1>
+    <p class="subtitle">A tiny point &amp; click tale</p>
+    <p class="story">Dawn is an hour away and the lighthouse lamp has gone dark.
+      Mira, the keeper's apprentice, must find oil and a spark —
+      and wake old Brine, who knows this rock better than anyone.</p>
+    <button id="begin">Begin the night</button>
+    <p class="controls">Click to walk &amp; use things · Click an item in your pack, then a hotspot, to use it · 1 / 2 picks an item</p>
+  </div>
+
+  <div id="win-banner" class="hidden">
+    <h2>The light is back!</h2>
+    <p>Ships out at sea turn home toward Gull Rock. Brine smiles for the first time in years.</p>
+    <button id="again">Play again</button>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
